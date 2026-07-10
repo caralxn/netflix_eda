@@ -3,6 +3,8 @@
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Cleaning-orange.svg)
 ![Seaborn](https://img.shields.io/badge/Seaborn-Visualizations-red.svg)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualizations-lightgrey.svg)
+![NumPy](https://img.shields.io/badge/NumPy-Data%20Computation-blue.svg)
 
 ## 📌 Project Overview
 This project delivers a comprehensive Exploratory Data Analysis (EDA) and Feature Engineering pipeline using the global Netflix content library dataset. 
